@@ -1,0 +1,5 @@
+import Section from "./Section"; import FileViewer from "./FileViewer"; import { Trophy } from "lucide-react";
+import { mootImage } from "../data/documents";
+export default function MootAchievements(){return <Section id="moot" number="05" title="Moot Achievements" intro="Oral advocacy, courtroom craft and the discipline of legal argument.">
+ <article className="moot-card"><div className="moot-copy"><div className="card-topline"><span>MOOT COURT · 2025</span><Trophy size={19}/></div><span className="award-overline">RECOGNITION</span><h3>Highest Scorer<br/><em>in the Courtroom.</em></h3><p className="moot-event">15TH NASCENT MOOT COURT COMPETITION, 2025<br/>SYMBIOSIS LAW SCHOOL, NOIDA</p><ul><li>Focused on Contract Law and the Specific Relief Act.</li><li>Secured 2nd Position Overall.</li><li>Commended by the Presiding Judge for Oral Advocacy.</li></ul></div><div className="moot-upload"><span className="eyebrow">COMPETITION PHOTOGRAPH</span><FileViewer src={mootImage} type="image" label="NASCENT Moot Court 2025 photograph"/></div></article>
+ </Section>}

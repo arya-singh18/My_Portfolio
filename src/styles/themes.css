@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  --bg: #f8f3f1;
+  --surface: #fffaf8;
+  --panel: #f2e7e5;
+  --text: #382a30;
+  --muted: #796a70;
+  --line: #eadbdc;
+  --line-strong: #d4b9bd;
+  --accent: #bd7184;
+  --accent-gold: #c8a96b;
+  --hero: #f0e4e4;
+  --hero-text: #382a30;
+  --hero-muted: #746168;
+  --button: #bd7184;
+  --button-text: #fffaf8;
+  --success: #527d68;
+  --success-bg: rgba(82, 125, 104, .11);
+  --ongoing: #92703c;
+  --ongoing-bg: rgba(146, 112, 60, .11);
+  --upcoming: #94647a;
+  --upcoming-bg: rgba(148, 100, 122, .11);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
